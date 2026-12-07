@@ -17,19 +17,19 @@ Diploma in Information Technology
 💻 Technical Skills
 
 Programming Languages
-Python
-Java
-HTML
-JavaScript
-Database
-PostgreSQL
-MongoDB
-SQL
-Tools
-Git & GitHub
-VS Code
-Google Colab
-Canva
+-Python
+-Java
+-HTML
+-JavaScript
+-Database
+-PostgreSQL
+-MongoDB
+-SQL
+-Tools
+-Git & GitHub
+-VS Code
+-Google Colab
+-Canva
 
 🚀 Projects
 
@@ -45,10 +45,10 @@ Healthy360 – Explainable AI platform for health and lifestyle recommendations 
 
 📚 Currently Learning
 
-Machine Learning
-Data Analytics
-Software Engineering
-Artificial Intelligence
+-Machine Learning
+-Data Analytics
+-Software Engineering
+-Artificial Intelligence
 
  📫 Connect With Me
 
