@@ -8,11 +8,11 @@ I'm interested in software development, data analytics, machine learning, and ar
 
 🎓 Education
 
-University of Wollongong, Singapore – Big Data & AI
+- University of Wollongong, Singapore – Big Data & AI
 
-Higher National Diploma in Civil Engineering
+- Higher National Diploma in Civil Engineering
 
-Diploma in Information Technology
+- Diploma in Information Technology
 
 💻 Technical Skills
 
@@ -35,13 +35,13 @@ Programming Languages
 
 Projects I'm working on and have developed:
 
-Event Planner – Java Spring Boot backend with MongoDB.
+- Event Planner – Java Spring Boot backend with MongoDB.
 
-Machine Learning – CNN image classification using PyTorch.
+- Machine Learning – CNN image classification using PyTorch.
 
-Data Mining – Decision Tree classification implemented from scratch using Python.
+- Data Mining – Decision Tree classification implemented from scratch using Python.
 
-Healthy360 – Explainable AI platform for health and lifestyle recommendations (academic team project).
+- Healthy360 – Explainable AI platform for health and lifestyle recommendations (academic team project).
 
 📚 Currently Learning
 
