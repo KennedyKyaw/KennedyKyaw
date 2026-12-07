@@ -1,5 +1,5 @@
 ## Hi, I'm Min Khant Kyaw (Kennedy) 👋
-<!--
+
 Big Data & AI Student | Aspiring Software Developer
 
 I'm currently studying Big Data and Artificial Intelligence at the University of Wollongong in Singapore.
@@ -71,4 +71,3 @@ Artificial Intelligence
 LinkedIn: www.linkedin.com/in/kennedy-kyaw-6a79a823b
 
 Email: mkkyaw9@gmail.com
--->
